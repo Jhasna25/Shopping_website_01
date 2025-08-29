@@ -1,0 +1,177 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    font-family: "Open Sans", sans-serif;
+    font-weight: 400;
+    background-color: #f2eded;
+}
+
+.main{
+    height: 100vh;
+    width: 100%;
+}
+
+.nav{
+    height: 110px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+}
+
+.nav img{
+    height: 70px;
+    width: auto;
+    margin-right: 60px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.nav-1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nav-1 ul{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    list-style: none;
+}
+
+.nav-1 ul li{
+    margin-right: 40px;
+    font-weight: 500;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.nav-1 ul li:hover{
+    text-decoration: underline;
+}
+
+.nav-2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+span{
+    margin-right: 40px;
+    font-size: 21px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+span:hover{
+    color: #a5a4a4;
+}
+
+.content{
+    display: flex;
+    margin: 20px;
+}
+
+.content-left{
+    padding: 50px 100px 50px 50px;
+    height: calc(100% - 110px);
+    width: 40%;
+}
+
+.content-left h5{
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.content-left h2{
+    font-size: 38px;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 35px;
+}
+
+.content-left p{
+    font-size: 15px;
+    font-weight: 500;
+    margin-bottom: 35px;
+}
+
+.btn{
+    border: none;
+    background-color: black;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 50% 50%;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    transform: background-color 0.3s;
+}
+
+.btn:hover{
+    background-color: #8c8a8a;
+    color: rgb(25, 25, 25);
+    font-weight: bold;
+}
+
+.content-right{
+    height: 100%;
+    width: 60%;
+    padding: 50px 70px;
+    white-space: nowrap;
+}
+
+.product{
+    height: 400px;
+    width: 250px;
+    background-color: rgb(186, 185, 185);
+    position: relative;
+    box-shadow: 0 5px 10px rgba(17, 0, 17, 0.3);
+    display: inline-block;
+    margin-right: 20px;
+}
+
+.product img{
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+    position: absolute;
+    bottom: 26%;
+}
+
+.product h4{
+    font-size: 18px;
+    text-transform: capitalize;
+    position: absolute;
+    bottom: 37%;
+}
+
+.category{
+    position: absolute;
+    bottom: 28%;
+    font-weight: 500px;
+    text-transform: capitalize;
+}
+
+.color{
+    position: absolute;
+    bottom: 20%;
+    font-weight: 500px;
+    text-transform: capitalize;
+}
+
+.price{
+     position: absolute;
+    bottom: 8%;
+    font-weight: 500px;
+    font: 18px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
